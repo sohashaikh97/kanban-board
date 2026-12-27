@@ -1,0 +1,249 @@
+/* css variabales */
+
+
+
+:root {
+
+    --primary : #0D9488;
+    --primary-dark : #0F766E;
+    --black : #171717;
+    --white : #FFFFFF;
+    --background : #fffefe;
+    --text-muted : #737373;
+    --border : #E5E7EB;
+
+    /* col colors */
+
+    --high : #DC4444;
+    --high-bg : #FEF0F0;
+    --medium : #D28A20;
+    --medium-bg : #FFF6E7;
+    --low : #16845D;
+    --low-bg: #EAF7F0;
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--black);
+}
+
+
+
+
+
+/*** header ***/
+
+.theheader{
+    background-color: var(--white);
+    padding: 22px;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo{
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--black);
+}
+
+.logo span{
+    color: var(--primary);
+}
+
+
+
+
+/*** main container ***/
+
+.maincontainer{
+   width: 92%;
+   max-width: 1400px;
+   margin: 0 auto;
+}
+
+/* heading section */
+.heading{
+    margin: 70px 0 65px;
+}
+
+.heading h1{
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.heading p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* add task section */
+.add-task-section{
+    background-color: var(--white);
+    border: 3px solid var(--black);
+    border-radius: 10px;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+.task-form{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.task-form input,
+.task-form select{
+    height: 50px;
+    outline: none;
+    border: 2px solid var(--primary);
+    border-radius: 8px;
+    font-size: 16px;
+    color: var(--black);
+    padding: 10px;
+    background-color: var(--white);
+}
+
+.task-form input{
+    flex: 1;
+    min-width: 0;
+}
+
+.task-form input::placeholder{
+    color: var(--text-muted);
+}
+
+.task-form select{
+    width: 170px;
+    cursor: pointer;
+}
+
+.task-form input:focus,
+.task-form select:focus{
+    border: 1px solid var(--primary-dark);
+}
+
+.task-form button{
+    height: 50px;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px;
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+.task-form button:hover{
+    background-color: var(--primary-dark);
+}
+
+
+
+
+
+/* kanban board */
+
+.kanban-board{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.column{
+    background-color: var(--black);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    min-height: 400px;
+    color: var(--white);
+}
+
+.column-header{
+    margin-bottom: 20px;
+}
+
+.column-header h3{
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-count{
+    color: var(--primary-dark);
+    background-color: var(--white);
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 14px;
+    font-weight:bold;
+}
+
+.task-list{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.task-card{
+    background-color: var(--white);
+    border: 1px solid var(--primary-dark);
+    border-radius: 10px;
+    padding: 18px;
+    transition: transform 0.2s ease;
+}
+
+.task-card:hover{
+    transform: translateY(-3px);
+}
+
+.task-title{
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom:  12px;
+    line-height: 1.4;
+    color: var(--black);
+}
+
+.priority{
+    display: inline-block;
+    padding:  5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.priority-high{
+    color: var(--high);
+    background-color: var(--high-bg);
+}
+
+.priority-medium{
+    color: var(--medium);
+    background-color: var(--medium-bg);
+}
+
+.priority-low{
+    color: var(--low);
+    background-color: var(--low-bg);
+}
+
+.due-date{
+    color: var(--text-muted);
+    font-size: 12px;
+    margin-top: 14px;
+}

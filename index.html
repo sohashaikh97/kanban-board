@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kanban board</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="mediaquery.css">
+    </head>
+
+    
+
+    <body>
+
+
+        <!-- header -->
+        <header class="theheader">
+            <h2 class="logo">Kanban <span>Board.</span></h2>
+        </header>
+
+
+
+        <!-- main container -->
+        <main class="maincontainer">
+
+
+            <!-- heading -->
+            <section class="heading">
+                <h1>My Kanban Board</h1>
+                <p>Organize your tasks and track your progress.</p>
+            </section>
+
+
+
+
+            <!-- form -->
+            <section class="add-task-section">
+                <form class="task-form">
+
+                    <input type="text" placeholder="Enter task title..." aria-label="Task title">
+                    
+                    <select aria-label="Select task priority">
+                        <option value="">Select Priority</option>
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+
+                    <button type="button"> + Add Task </button>
+
+                </form>
+            </section>
+
+
+
+            <!-- kanban board -->
+            <section class="kanban-board">
+
+                <!-- to do col -->
+                <div class="column">
+                    <div class="column-header">
+                        <h3> To Do <span class="task-count"> (3) </span></h3> 
+                    </div>
+
+
+                    <div class="task-list">
+
+                        <article class="task-card">
+                            <h4 class="task-title">Design Homepage</h4>
+                            <span class="priority priority-high">High</span>
+                            <p class="due-date">Due: 29 Dec 2026</p>
+                        </article>
+
+                        <article class="task-card">
+                            <h4 class="task-title">Create Navigation Bar</h4>
+                            <span class="priority priority-medium">Medium</span>
+                            <p class="due-date">Due: 30 Dec 2026</p>
+                        </article>
+
+                        <article class="task-card">
+                            <h4 class="task-title">Choose Color Palette</h4>
+                            <span class="priority priority-low">Low</span>
+                            <p class="due-date">Due: 02 Jan 2027</p>
+                        </article>
+
+                    </div> <!-- task list -->
+                </div> <!-- column -->
+
+
+
+
+
+                <!-- in progress col -->
+                <div class="column">
+                    <div class="column-header">
+                        <h3> In Progress <span class="task-count"> (2) </span></h3> 
+                    </div>
+
+
+                    <div class="task-list">
+
+                        <article class="task-card">
+                            <h4 class="task-title">Develop Login Page</h4>
+                            <span class="priority priority-high">High</span>
+                            <p class="due-date">Due: 28 Dec 2026</p>
+                        </article>
+
+                        <article class="task-card">
+                            <h4 class="task-title">Build Dashboard UI</h4>
+                            <span class="priority priority-medium">Medium</span>
+                            <p class="due-date">Due: 03 Jan 2027</p>
+                        </article>
+
+                    </div> <!-- task list -->
+                </div> <!-- column -->
+
+
+
+
+
+                <!-- done col -->
+                <div class="column">
+                    <div class="column-header">
+                        <h3> Done <span class="task-count"> (1) </span></h3> 
+                    </div>
+
+
+                    <div class="task-list">
+
+                        <article class="task-card">
+                            <h4 class="task-title">Project Setup</h4>
+                            <span class="priority priority-low">Low</span>
+                            <p class="due-date">Due: 26 Dec 2026</p>
+                        </article>
+
+                    </div> <!-- task list -->
+                </div> <!-- column -->
+
+            </section>
+
+        </main>
+
+
+
+
+    <script src="script.js"></script>
+    </body>
+</html>

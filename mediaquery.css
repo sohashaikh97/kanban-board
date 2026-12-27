@@ -1,0 +1,93 @@
+/* responsive code */
+
+
+@media (max-width: 900px){
+
+   .maincontainer{
+    width: 94%;
+
+   }
+
+   .heading{
+    margin: 50px 0 40px;
+   }
+
+   .kanban-board{
+    grid-template-columns: repeat(2, 1fr);
+   }
+
+}
+
+
+@media(max-width: 600px){
+
+    .theheader{
+        padding: 18px 4%;
+    }
+
+    .logo{
+        font-size: 22px;
+    }
+
+    .maincontainer{
+        width: 92%;
+    }
+
+    .heading{
+        margin: 35px 0 25px;
+    }
+
+    .heading h1{
+        font-size: 24px;
+    }
+
+    .heading p {
+        font-size: 13px;
+    }
+
+    .add-task-section{
+        padding: 15px;
+        border-width: 2px;
+    }
+
+    .task-form{
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px
+    }
+
+    .task-form input,
+    .task-form select,
+    .task-form button{
+        width: 100%;
+        height: 46px;
+        font-size:  14px;
+    }
+
+    .kanban-board{
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .column{
+        min-height:  auto;
+        padding: 16px;
+    }
+
+    .column-header{
+        margin-bottom: 15px;
+    }
+
+    .task-count{
+        padding: 5px 8px;
+        font-size: 12px;
+    }
+
+    .task-card{
+        padding: 15px;
+    }
+
+    .task-title{
+        font-size: 14px;
+    }
+}
